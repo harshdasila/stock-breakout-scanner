@@ -1,0 +1,68 @@
+{
+  "symbol": "SUNPHARMA.NS",
+  "score": 62.5,
+  "raw_score": 50,
+  "max_raw_score": 80,
+  "close": 1862.5,
+  "distance_to_breakout": 2.822705638895681,
+  "breakout_level": 1916.5999755859375,
+  "volume_ratio": 1.0716096735992913,
+  "rs_score": 17.452385296518315,
+  "atr_percentile": 52.96610169491526,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": true,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 10,
+      "max": 10,
+      "condition_met": true,
+      "detail": "EMA20=1838.08, EMA50=1813.69, EMA200=1752.26"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=52.97% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "Distance to breakout=2.82% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.07 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=17.45% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 72.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 72,
+    "analysis_summary": "The stock SUNPHARMA.NS exhibits a bullish trend alignment with EMA20 > EMA50 > EMA200, and it is close to its breakout level with a distance of 2.82%. The relative strength score indicates outperformance compared to the Nifty 50 index. However, the absence of an ATR squeeze and low volume contraction score are concerns.",
+    "key_catalysts": [
+      "Bullish EMA alignment with EMA20 > EMA50 > EMA200",
+      "Close proximity to the breakout level with a distance of 2.82%",
+      "Outperformance relative to the Nifty 50 index with an RS Score of 17.45%"
+    ],
+    "risk_factors": [
+      "Lack of volatility contraction with an ATR Percentile of 52.97%, which is above the squeeze threshold",
+      "Low volume contraction with a Volume Ratio of 1.07, indicating potential lack of institutional buying"
+    ]
+  },
+  "final_score": 67.25
+}

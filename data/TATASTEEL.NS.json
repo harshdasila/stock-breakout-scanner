@@ -1,0 +1,68 @@
+{
+  "symbol": "TATASTEEL.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 188.05999755859375,
+  "distance_to_breakout": 16.194294708695157,
+  "breakout_level": 224.39999389648438,
+  "volume_ratio": 1.1307422347659168,
+  "rs_score": 21.125079156405647,
+  "atr_percentile": 54.23728813559322,
+  "market_structure": "Bearish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=197.83, EMA50=202.34, EMA200=191.79"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=54.24% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=16.19% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.13 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=21.13% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "LOW",
+    "confidence_score": 60,
+    "analysis_summary": "The stock TATASTEEL.NS is currently not exhibiting strong technical indicators for a breakout. The distance to the breakout level is 16.19%, which is not near, and the ATR percentile is 54.24%, indicating no volatility squeeze. The trend alignment is also not bullish, with EMA20, EMA50, and EMA200 not in a bullish sequence. However, the relative strength score is 21.13%, indicating outperformance against the Nifty 50.",
+    "key_catalysts": [
+      "Relative strength outperformance against the Nifty 50",
+      "Breakout score of 25.0% indicating some potential for a move",
+      "Current price below the EMA200, which could act as a support level"
+    ],
+    "risk_factors": [
+      "Bearish market structure trend and latest candle pattern",
+      "Lack of volatility contraction and volume confirmation for a breakout"
+    ]
+  },
+  "final_score": 42.5
+}

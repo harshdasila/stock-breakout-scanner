@@ -1,0 +1,68 @@
+{
+  "symbol": "BHARTIARTL.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 1852.0,
+  "distance_to_breakout": 5.210361668748239,
+  "breakout_level": 1953.800048828125,
+  "volume_ratio": 1.0537562833452725,
+  "rs_score": -4.475845264406864,
+  "atr_percentile": 46.186440677966104,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=1854.35, EMA50=1853.94, EMA200=1918.70"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=46.19% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=5.21% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.05 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-4.48% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 70.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "breakout_probability": "LOW",
+    "confidence_score": 70,
+    "analysis_summary": "The stock BHARTIARTL.NS is currently exhibiting a bearish trend with a lack of volatility contraction, inadequate breakout distance, and poor trend alignment. The Relative Strength score is negative, indicating underperformance compared to the Nifty 50 index. The latest candle pattern also shows a bearish signal.",
+    "key_catalysts": [
+      "The ATR Percentile is 46.19%, which is above the squeeze threshold of 30.0%, indicating a lack of volatility contraction.",
+      "The Breakout Distance is 5.21%, which is above the threshold of 3.0%, indicating the stock is not close to its breakout level.",
+      "The Relative Strength score is -4.48%, indicating the stock is underperforming the Nifty 50 index."
+    ],
+    "risk_factors": [
+      "The Volume Ratio is 1.05, which is above the contraction threshold of 0.75, indicating a potential lack of institutional buying or volume expansion.",
+      "The Trend & EMA Alignment score is 0/10, indicating a lack of bullish alignment among the EMAs."
+    ]
+  },
+  "final_score": 35.0
+}

@@ -1,0 +1,68 @@
+{
+  "symbol": "INFY.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 1000.4000244140625,
+  "distance_to_breakout": 24.498111364976417,
+  "breakout_level": 1325.0,
+  "volume_ratio": 1.641139104326157,
+  "rs_score": -34.12170232309128,
+  "atr_percentile": 72.03389830508475,
+  "market_structure": "Bearish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=1098.84, EMA50=1160.62, EMA200=1346.80"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=72.03% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=24.50% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.64 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-34.12% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 70.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "breakout_probability": "LOW",
+    "confidence_score": 70,
+    "analysis_summary": "The stock INFY.NS exhibits a bearish market structure with a low breakout score, indicating a low probability of an imminent breakout. The distance to the breakout level is significant at 24.50%, and the ATR percentile is high, suggesting no volatility contraction. Furthermore, the trend alignment is not bullish, and the relative strength vs Nifty is negative, indicating underperformance.",
+    "key_catalysts": [
+      "Bearish market structure trend",
+      "Low breakout score of 0.0% and significant distance to breakout level",
+      "Negative relative strength vs Nifty, indicating underperformance"
+    ],
+    "risk_factors": [
+      "Invalidation of the bearish view if the stock price breaks above the 50-day high with expanding volume",
+      "Potential for a short-term reversal if the ATR percentile drops below 30.0%, indicating a volatility contraction"
+    ]
+  },
+  "final_score": 35.0
+}

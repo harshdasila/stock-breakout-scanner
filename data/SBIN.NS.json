@@ -1,0 +1,68 @@
+{
+  "symbol": "SBIN.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 1026.9000244140625,
+  "distance_to_breakout": 8.390198568588175,
+  "breakout_level": 1120.949951171875,
+  "volume_ratio": 0.8214256091279623,
+  "rs_score": 16.089293940735484,
+  "atr_percentile": 57.6271186440678,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=1018.70, EMA50=1019.64, EMA200=996.76"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=57.63% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=8.39% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=0.82 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=16.09% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock SBIN.NS shows a mixed technical picture. While it has a relatively high breakout score and is outperforming the Nifty 50, the current trend and EMA alignment do not strongly support a bullish breakout. The distance to the breakout level is also not near, and volatility contraction is not evident. However, the relative strength vs Nifty is a positive factor.",
+    "key_catalysts": [
+      "Relative strength vs Nifty is positive, indicating outperformance",
+      "Breakout score is 25%, suggesting some potential for a move",
+      "Bullish market structure trend"
+    ],
+    "risk_factors": [
+      "Lack of volatility contraction and ATR squeeze",
+      "Trend and EMA alignment do not support a strong bullish breakout"
+    ]
+  },
+  "final_score": 42.5
+}

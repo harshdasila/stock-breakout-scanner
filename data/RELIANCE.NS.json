@@ -1,0 +1,68 @@
+{
+  "symbol": "RELIANCE.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 1293.9000244140625,
+  "distance_to_breakout": 12.182706462990799,
+  "breakout_level": 1473.4000244140625,
+  "volume_ratio": 0.9536800880473485,
+  "rs_score": -9.041578950764162,
+  "atr_percentile": 48.30508474576271,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=1313.44, EMA50=1335.77, EMA200=1401.76"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=48.31% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=12.18% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=0.95 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-9.04% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 40.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "LOW",
+    "confidence_score": 40,
+    "analysis_summary": "The stock RELIANCE.NS is currently not exhibiting strong technical indicators for a breakout. The distance to the breakout level is 12.18%, which is relatively far, and the breakout score is 0.0%. The trend alignment is not bullish, and the relative strength vs Nifty is negative. Although the market structure trend is bullish, the latest candle pattern is bearish, indicating a lack of momentum for a potential breakout.",
+    "key_catalysts": [
+      "The market structure trend is bullish, which could potentially support a breakout if other technical factors align.",
+      "A significant increase in volume and a shift in the relative strength could potentially catalyze a breakout.",
+      "A decrease in the distance to the breakout level, combined with an improvement in other technical indicators, could increase the likelihood of a breakout."
+    ],
+    "risk_factors": [
+      "The lack of volatility contraction (ATR percentile of 48.31%) and the low volume ratio (0.95) suggest that the stock may not be poised for an explosive breakout.",
+      "The bearish latest candle pattern and negative relative strength vs Nifty are significant risk factors that could invalidate a potential breakout scenario."
+    ]
+  },
+  "final_score": 20.0
+}

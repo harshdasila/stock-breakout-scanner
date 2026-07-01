@@ -1,0 +1,68 @@
+{
+  "symbol": "HDFCBANK.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 797.9500122070312,
+  "distance_to_breakout": 2.08001125281826,
+  "breakout_level": 814.9000244140625,
+  "volume_ratio": 1.3193631812496263,
+  "rs_score": -12.348613820998267,
+  "atr_percentile": 63.13559322033898,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": true
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=779.43, EMA50=782.14, EMA200=865.88"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=63.14% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "Distance to breakout=2.08% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.32 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-12.35% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "LOW",
+    "confidence_score": 60,
+    "analysis_summary": "The stock HDFCBANK.NS is approaching its breakout level with a distance of 2.08%, but lacks strong technical evidence to support a high-probability breakout. The absence of an ATR squeeze, bearish candle pattern, and lack of bullish EMA alignment are key concerns.",
+    "key_catalysts": [
+      "Close proximity to the breakout level (2.08% distance) could lead to a potential breakout if accompanied by volume expansion and trend alignment.",
+      "Bullish market structure trend indicates potential for higher highs and higher lows.",
+      "Breakout distance detail score of 20/20 suggests the stock is near its breakout level."
+    ],
+    "risk_factors": [
+      "Lack of volatility contraction (ATR percentile of 63.14%) and absence of volume contraction (volume ratio of 1.32) reduce the likelihood of an explosive breakout.",
+      "Bearish candle pattern and negative relative strength score (-12.35%) indicate the stock may not be ready for a strong breakout."
+    ]
+  },
+  "final_score": 42.5
+}

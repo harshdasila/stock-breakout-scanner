@@ -1,0 +1,68 @@
+{
+  "symbol": "ITC.NS",
+  "score": 18.75,
+  "raw_score": 15,
+  "max_raw_score": 80,
+  "close": 286.95001220703125,
+  "distance_to_breakout": 9.73576039121635,
+  "breakout_level": 317.8999938964844,
+  "volume_ratio": 1.3177718863823276,
+  "rs_score": -22.695594453125945,
+  "atr_percentile": 13.135593220338984,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=289.81, EMA50=295.52, EMA200=335.11"
+    },
+    "ATR_squeeze": {
+      "score": 15,
+      "max": 15,
+      "condition_met": true,
+      "detail": "ATR Percentile=13.14% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=9.74% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.32 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-22.70% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock ITC.NS is currently in a consolidating market structure with a breakout level at 317.8999938964844, which is 9.74% away from the current close price. Although the ATR percentile indicates a volatility squeeze, other factors such as trend alignment, volume contraction, and relative strength vs Nifty are not supportive of a bullish breakout. The latest candle pattern also indicates a bearish trend.",
+    "key_catalysts": [
+      "Volatility contraction as indicated by the ATR percentile of 13.14%, which could precede an explosive breakout",
+      "The stock's distance to breakout is relatively close, but not close enough to confirm an imminent breakout",
+      "The market structure is consolidating, which could be a precursor to a breakout or a breakdown"
+    ],
+    "risk_factors": [
+      "The lack of bullish EMA alignment and the bearish latest candle pattern increase the risk of a breakdown",
+      "The negative relative strength vs Nifty indicates that the stock is underperforming the benchmark index, which could limit the upside potential"
+    ]
+  },
+  "final_score": 39.375
+}

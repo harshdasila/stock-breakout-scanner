@@ -1,0 +1,68 @@
+{
+  "symbol": "WIPRO.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 170.38999938964844,
+  "distance_to_breakout": 19.246445786896473,
+  "breakout_level": 211.0,
+  "volume_ratio": 0.9208435468414853,
+  "rs_score": -30.37303415360444,
+  "atr_percentile": 36.016949152542374,
+  "market_structure": "Bearish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=182.35, EMA50=191.02, EMA200=218.00"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=36.02% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=19.25% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=0.92 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-30.37% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 70.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "breakout_probability": "LOW",
+    "confidence_score": 70,
+    "analysis_summary": "The stock WIPRO.NS exhibits a bearish market structure with a low breakout score, indicating a low probability of an imminent breakout. The lack of EMA alignment, high ATR percentile, and significant distance to the breakout level further support this assessment.",
+    "key_catalysts": [
+      "Bearish market structure trend",
+      "Low breakout score of 0.0%",
+      "Lack of EMA alignment with EMA20 < EMA50 < EMA200"
+    ],
+    "risk_factors": [
+      "High ATR percentile of 36.02% indicating low volatility contraction",
+      "Negative relative strength score of -30.37% vs Nifty 50"
+    ]
+  },
+  "final_score": 35.0
+}

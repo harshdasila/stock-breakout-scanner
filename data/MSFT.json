@@ -1,0 +1,58 @@
+{
+  "symbol": "MSFT",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 105.0,
+  "distance_to_breakout": 4.545454545454546,
+  "breakout_level": 110.0,
+  "volume_ratio": 1.0,
+  "rs_score": NaN,
+  "atr_percentile": NaN,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": true,
+    "bearish": false,
+    "inside_bar": true,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=105.00, EMA50=105.00, EMA200=105.00"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=nan% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=4.55% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.00 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=nan% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 30.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "confidence_score": 30.0,
+    "analysis_summary": "Bad"
+  },
+  "final_score": 15.0
+}

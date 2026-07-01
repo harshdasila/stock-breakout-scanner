@@ -1,0 +1,68 @@
+{
+  "symbol": "KOTAKBANK.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 392.25,
+  "distance_to_breakout": 5.207827073148823,
+  "breakout_level": 413.79998779296875,
+  "volume_ratio": 1.7505869104485137,
+  "rs_score": -0.7109627807303065,
+  "atr_percentile": 55.50847457627118,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=396.51, EMA50=390.92, EMA200=401.59"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=55.51% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=5.21% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.75 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-0.71% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "breakout_probability": "LOW",
+    "confidence_score": 60,
+    "analysis_summary": "The technical analysis of KOTAKBANK.NS indicates a low probability of a breakout due to several bearish factors. The stock is not in an ATR squeeze, the distance to the breakout level is 5.21% which is not near, and the trend alignment is not bullish. Additionally, the relative strength score is negative, indicating underperformance compared to the Nifty 50 index.",
+    "key_catalysts": [
+      "Bearish candle pattern",
+      "Lack of volatility contraction (ATR Percentile=55.51%)",
+      "Negative relative strength score (-0.71%)"
+    ],
+    "risk_factors": [
+      "Invalidation of the bearish view if the stock breaks out above the 50-day high with significant volume expansion",
+      "Potential trend reversal if the market structure shifts to a bullish pattern"
+    ]
+  },
+  "final_score": 30.0
+}

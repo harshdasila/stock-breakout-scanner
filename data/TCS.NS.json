@@ -1,0 +1,68 @@
+{
+  "symbol": "TCS.NS",
+  "score": 0.0,
+  "raw_score": 0,
+  "max_raw_score": 80,
+  "close": 2031.5,
+  "distance_to_breakout": 22.283856159143074,
+  "breakout_level": 2614.0,
+  "volume_ratio": 1.2441446214632705,
+  "rs_score": -32.95367893898723,
+  "atr_percentile": 68.64406779661016,
+  "market_structure": "Bearish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": true
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=2157.33, EMA50=2276.32, EMA200=2692.58"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=68.64% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=22.28% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.24 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-32.95% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 70.0,
+  "ai_analysis": {
+    "verdict": "BEARISH",
+    "breakout_probability": "LOW",
+    "confidence_score": 70,
+    "analysis_summary": "The technical indicators for TCS.NS suggest a bearish outlook due to the lack of EMA alignment, high ATR percentile indicating no volatility squeeze, significant distance to the breakout level, and underperformance relative to the Nifty 50 index.",
+    "key_catalysts": [
+      "Bearish market structure trend",
+      "Outside bar candle pattern indicating potential continuation of the downtrend",
+      "Negative relative strength score showing underperformance compared to the Nifty 50"
+    ],
+    "risk_factors": [
+      "Invalidation of the bearish outlook if the stock price breaks above the 50-day high with significant volume expansion",
+      "Potential reversal if the ATR percentile drops below 30%, indicating a volatility squeeze"
+    ]
+  },
+  "final_score": 35.0
+}

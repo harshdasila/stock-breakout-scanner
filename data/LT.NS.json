@@ -1,0 +1,68 @@
+{
+  "symbol": "LT.NS",
+  "score": 37.5,
+  "raw_score": 30,
+  "max_raw_score": 80,
+  "close": 4143.39990234375,
+  "distance_to_breakout": 3.017108073790211,
+  "breakout_level": 4272.2998046875,
+  "volume_ratio": 0.7988344322521796,
+  "rs_score": 11.964753392552963,
+  "atr_percentile": 63.559322033898304,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 10,
+      "max": 10,
+      "condition_met": true,
+      "detail": "EMA20=4113.33, EMA50=4037.66, EMA200=3927.23"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=63.56% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=3.02% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=0.80 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=11.96% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 72.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 72,
+    "analysis_summary": "The stock LT.NS exhibits a bullish trend alignment with EMA20 > EMA50 > EMA200, and its relative strength against the Nifty 50 is positive, indicating sector leadership. However, the ATR percentile is not in a squeeze, and the volume contraction detail does not confirm a valid contraction, which are necessary for a high-probability breakout. The distance to the breakout level is near, but the lack of volume expansion and a bearish latest candle pattern temper the bullish outlook.",
+    "key_catalysts": [
+      "Bullish EMA alignment (EMA20 > EMA50 > EMA200) supports the uptrend",
+      "Relative strength outperformance against the Nifty 50 indicates stock leadership",
+      "Close proximity to the breakout level (3.02% away) suggests potential for imminent move"
+    ],
+    "risk_factors": [
+      "Lack of ATR squeeze and volume contraction undermines the breakout potential",
+      "Bearish latest candle pattern may indicate short-term resistance to the upside"
+    ]
+  },
+  "final_score": 54.75
+}

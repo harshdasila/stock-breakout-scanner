@@ -1,0 +1,68 @@
+{
+  "symbol": "NTPC.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 356.6499938964844,
+  "distance_to_breakout": 13.935811016065253,
+  "breakout_level": 414.3999938964844,
+  "volume_ratio": 0.7875641597464804,
+  "rs_score": 21.11852388475972,
+  "atr_percentile": 62.28813559322034,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": true,
+    "bearish": false,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=362.64, EMA50=371.61, EMA200=361.97"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=62.29% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=13.94% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=0.79 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=21.12% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock NTPC.NS exhibits a bullish market structure with a relative strength score of 21.12%, indicating outperformance against the Nifty 50. Although the trend alignment is not ideal, the latest candle pattern is bullish, and the volume contraction detail suggests a potential setup for a breakout. However, the distance to breakout is 13.94%, which is not near, and the ATR percentile is 62.29%, indicating no squeeze.",
+    "key_catalysts": [
+      "Relative strength outperformance against the Nifty 50",
+      "Bullish market structure and latest candle pattern",
+      "Volume contraction detail suggesting a potential breakout setup"
+    ],
+    "risk_factors": [
+      "Distance to breakout is 13.94%, which is not near and may require more time or catalysts to reach the breakout level",
+      "Lack of ATR squeeze and trend alignment may reduce the probability of an explosive breakout"
+    ]
+  },
+  "final_score": 42.5
+}

@@ -1,0 +1,68 @@
+{
+  "symbol": "ONGC.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 234.89999389648438,
+  "distance_to_breakout": 23.609758082444106,
+  "breakout_level": 307.5,
+  "volume_ratio": 1.6371511269776005,
+  "rs_score": 10.067625847398908,
+  "atr_percentile": 58.89830508474576,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": true,
+    "bearish": false,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=249.91, EMA50=263.53, EMA200=261.68"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=58.90% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=23.61% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.64 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=10.07% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock ONGC.NS is currently consolidating with a bullish candle pattern, indicating potential for a breakout. However, the distance to the breakout level is 23.61%, which is not near, and the ATR percentile is 58.90%, indicating no volatility squeeze. The relative strength score is 10.07%, showing outperformance against the Nifty 50, but the trend alignment and volume contraction are not favorable.",
+    "key_catalysts": [
+      "Relative strength outperformance against the Nifty 50",
+      "Bullish candle pattern indicating potential upside",
+      "Consolidating market structure which could lead to a breakout"
+    ],
+    "risk_factors": [
+      "Lack of volatility squeeze and high ATR percentile",
+      "Distance to breakout level is 23.61%, which may require significant momentum to reach"
+    ]
+  },
+  "final_score": 42.5
+}

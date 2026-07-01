@@ -1,0 +1,68 @@
+{
+  "symbol": "AXISBANK.NS",
+  "score": 37.5,
+  "raw_score": 30,
+  "max_raw_score": 80,
+  "close": 1345.699951171875,
+  "distance_to_breakout": 3.885438566006421,
+  "breakout_level": 1400.0999755859375,
+  "volume_ratio": 1.1044358206548943,
+  "rs_score": 20.20343244421334,
+  "atr_percentile": 58.05084745762712,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 10,
+      "max": 10,
+      "condition_met": true,
+      "detail": "EMA20=1340.51, EMA50=1314.88, EMA200=1271.98"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=58.05% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=3.89% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.10 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=20.20% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 72.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 72,
+    "analysis_summary": "AXISBANK.NS exhibits a bullish trend alignment with EMA20 > EMA50 > EMA200, and the Relative Strength score indicates outperformance against the Nifty 50. However, the stock is not in an ATR squeeze, and the volume contraction is not confirmed, which tempers the breakout probability.",
+    "key_catalysts": [
+      "Bullish EMA alignment (EMA20 > EMA50 > EMA200) supports the uptrend",
+      "Outperformance against the Nifty 50, as indicated by the Relative Strength score",
+      "Close proximity to the breakout level (3.89% away) with a potential for volume expansion"
+    ],
+    "risk_factors": [
+      "Lack of volatility contraction (ATR Percentile=58.05%) reduces the likelihood of an explosive breakout",
+      "Bearish latest candle pattern may indicate short-term resistance"
+    ]
+  },
+  "final_score": 54.75
+}

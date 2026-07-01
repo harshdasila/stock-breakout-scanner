@@ -1,0 +1,68 @@
+{
+  "symbol": "MARUTI.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 14115.0,
+  "distance_to_breakout": -0.9945621064682313,
+  "breakout_level": 13976.0,
+  "volume_ratio": 3.1385033201602615,
+  "rs_score": -7.433939830263547,
+  "atr_percentile": 69.91525423728814,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": true,
+    "bearish": false,
+    "inside_bar": false,
+    "outside_bar": true
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=13460.11, EMA50=13411.60, EMA200=13978.21"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=69.92% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "Distance to breakout=-0.99% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=3.14 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=-7.43% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock MARUTI.NS is close to its breakout level with a distance of -0.99%, indicating a potential breakout. The latest candle pattern shows an outside bar, which could be a sign of a potential breakout. However, the ATR percentile is high, and the volume ratio does not indicate a contraction, which are negative factors. The trend alignment is not bullish, and the relative strength score is negative, indicating underperformance compared to the Nifty 50.",
+    "key_catalysts": [
+      "Close proximity to the breakout level",
+      "Bullish market structure trend",
+      "Outside bar candle pattern indicating potential breakout"
+    ],
+    "risk_factors": [
+      "High ATR percentile indicating high volatility",
+      "Negative relative strength score and lack of bullish EMA alignment"
+    ]
+  },
+  "final_score": 42.5
+}

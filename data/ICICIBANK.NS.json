@@ -1,0 +1,68 @@
+{
+  "symbol": "ICICIBANK.NS",
+  "score": 50.0,
+  "raw_score": 40,
+  "max_raw_score": 80,
+  "close": 1375.199951171875,
+  "distance_to_breakout": 2.051285529068732,
+  "breakout_level": 1404.0,
+  "volume_ratio": 1.195134560243751,
+  "rs_score": 10.778676949171274,
+  "atr_percentile": 78.8135593220339,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=1332.30, EMA50=1308.42, EMA200=1340.85"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=78.81% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "Distance to breakout=2.05% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.20 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=10.78% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock ICICIBANK.NS is approaching its breakout level with a distance of 2.05%, indicating a potential breakout. However, the technical indicators are mixed, with a lack of volatility contraction, non-bullish EMA alignment, and a bearish candle pattern. The relative strength vs Nifty is positive, but the volume contraction detail does not confirm a valid contraction.",
+    "key_catalysts": [
+      "The stock is close to its breakout level, which could lead to a potential breakout if accompanied by volume expansion.",
+      "The relative strength vs Nifty is positive, indicating sector/stock leadership.",
+      "The market structure trend is bullish, which could support a breakout."
+    ],
+    "risk_factors": [
+      "The lack of volatility contraction and non-bullish EMA alignment increases the risk of a false breakout.",
+      "The bearish candle pattern and volume ratio not confirming a valid contraction are negative factors that could invalidate a potential breakout."
+    ]
+  },
+  "final_score": 55.0
+}

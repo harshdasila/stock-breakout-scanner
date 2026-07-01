@@ -1,0 +1,68 @@
+{
+  "symbol": "HINDUNILVR.NS",
+  "score": 43.75,
+  "raw_score": 35,
+  "max_raw_score": 80,
+  "close": 2118.199951171875,
+  "distance_to_breakout": 12.034885748676286,
+  "breakout_level": 2408.0,
+  "volume_ratio": 1.6181275841761757,
+  "rs_score": 1.6666796532941897,
+  "atr_percentile": 27.11864406779661,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=2168.78, EMA50=2190.33, EMA200=2282.46"
+    },
+    "ATR_squeeze": {
+      "score": 15,
+      "max": 15,
+      "condition_met": true,
+      "detail": "ATR Percentile=27.12% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=12.03% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.62 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=1.67% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "MEDIUM",
+    "confidence_score": 60,
+    "analysis_summary": "The stock HINDUNILVR.NS is currently in a consolidating market structure with a bearish candle pattern, indicating potential resistance. However, it is in an ATR squeeze, which can precede explosive breakouts. The relative strength vs Nifty is positive, but the trend alignment and volume contraction do not strongly support a breakout.",
+    "key_catalysts": [
+      "ATR squeeze with a percentile of 27.12%, indicating low volatility and potential for a breakout",
+      "Relative strength vs Nifty is positive at 1.67%, indicating outperformance",
+      "Breakout distance of 12.03% is not extremely far, leaving room for potential movement"
+    ],
+    "risk_factors": [
+      "Lack of bullish EMA alignment and volume expansion, which are crucial for confirming a breakout",
+      "Bearish candle pattern and consolidating market structure, indicating potential resistance"
+    ]
+  },
+  "final_score": 51.875
+}

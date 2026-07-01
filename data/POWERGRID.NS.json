@@ -1,0 +1,68 @@
+{
+  "symbol": "POWERGRID.NS",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 286.29998779296875,
+  "distance_to_breakout": 11.894144625985705,
+  "breakout_level": 324.95001220703125,
+  "volume_ratio": 1.1959916398224741,
+  "rs_score": 16.995973614881876,
+  "atr_percentile": 57.6271186440678,
+  "market_structure": "Bullish",
+  "candle_pattern": {
+    "bullish": false,
+    "bearish": true,
+    "inside_bar": false,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=289.04, EMA50=293.68, EMA200=291.52"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=57.63% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "Distance to breakout=11.89% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.20 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "RS Score=17.00% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 60.0,
+  "ai_analysis": {
+    "verdict": "NEUTRAL",
+    "breakout_probability": "LOW",
+    "confidence_score": 60,
+    "analysis_summary": "The stock POWERGRID.NS is currently not exhibiting strong technical indicators for an imminent breakout. Although it shows relative strength against the Nifty 50 index, other critical factors such as volatility contraction, breakout distance, trend alignment, and volume confirmation do not strongly support a breakout scenario.",
+    "key_catalysts": [
+      "Relative strength against the Nifty 50 index is positive, indicating potential sector or stock leadership.",
+      "The market structure trend is bullish, suggesting a potential for higher highs and higher lows.",
+      "The current distance to the breakout level, while not near, suggests there is room for the stock to move towards its breakout level without immediate resistance."
+    ],
+    "risk_factors": [
+      "The lack of volatility contraction (ATR percentile is 57.63%, which is above the squeeze threshold of 30%) and the absence of a significant volume contraction or expansion indicate a lower probability of an explosive breakout.",
+      "The latest candle pattern is bearish, which could indicate short-term downward pressure on the stock price."
+    ]
+  },
+  "final_score": 42.5
+}

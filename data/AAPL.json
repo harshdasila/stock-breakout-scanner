@@ -1,0 +1,58 @@
+{
+  "symbol": "AAPL",
+  "score": 25.0,
+  "raw_score": 20,
+  "max_raw_score": 80,
+  "close": 102.0,
+  "distance_to_breakout": 2.857142857142857,
+  "breakout_level": 105.0,
+  "volume_ratio": 1.0,
+  "rs_score": NaN,
+  "atr_percentile": NaN,
+  "market_structure": "Consolidating",
+  "candle_pattern": {
+    "bullish": true,
+    "bearish": false,
+    "inside_bar": true,
+    "outside_bar": false
+  },
+  "score_breakdown": {
+    "EMA_alignment": {
+      "score": 0,
+      "max": 10,
+      "condition_met": false,
+      "detail": "EMA20=102.00, EMA50=102.00, EMA200=102.00"
+    },
+    "ATR_squeeze": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "ATR Percentile=nan% (<= 30.0% is squeeze)"
+    },
+    "Near_breakout": {
+      "score": 20,
+      "max": 20,
+      "condition_met": true,
+      "detail": "Distance to breakout=2.86% (<= 3.0% is near)"
+    },
+    "Volume_contraction": {
+      "score": 0,
+      "max": 15,
+      "condition_met": false,
+      "detail": "Volume Ratio=1.00 (<= 0.75 is contraction)"
+    },
+    "Relative_Strength": {
+      "score": 0,
+      "max": 20,
+      "condition_met": false,
+      "detail": "RS Score=nan% (> 0.0 is outperformance)"
+    }
+  },
+  "ai_score": 90.0,
+  "ai_analysis": {
+    "verdict": "BULLISH",
+    "confidence_score": 90.0,
+    "analysis_summary": "Good"
+  },
+  "final_score": 57.5
+}
